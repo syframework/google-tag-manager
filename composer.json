@@ -19,10 +19,10 @@
 		}
 	},
 	"require-dev": {
-		"phpunit/phpunit": "^10.2",
+		"phpunit/phpunit": "^13",
 		"sy/html": "^2.4"
 	},
 	"scripts": {
-		"test": "phpunit --coverage-text --coverage-filter src tests"
+		"test": "XDEBUG_MODE=coverage phpunit --coverage-text --coverage-filter src tests"
 	}
 }
